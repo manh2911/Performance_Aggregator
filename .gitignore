@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+ad_data.csv
+*.egg-info/
+.pytest_cache/
+RUNBOOK.local.md
+TEST_FLOW.local.md
